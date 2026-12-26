@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>60-Day Progress</title>
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body><main class="app">
+<header><div class="eyebrow">YOUR DAILY RECORD</div><h1>60-Day Progress</h1><p class="subtitle">Build a life you are proud of. One day at a time.</p></header>
+<section class="progress-card"><div class="progress-top"><div><span class="muted">OVERALL PROGRESS</span><strong id="progressText">0 / 60 days</strong></div><div class="percent" id="percent">0%</div></div><div class="track"><div id="progressBar"></div></div><p class="muted small" id="streakText">Your first completed day starts the record.</p></section>
+<section class="day-heading"><div><span class="eyebrow">TODAY</span><h2 id="dayTitle">Day 1 of 60</h2></div><span class="date" id="dateText"></span></section>
+<section class="mission-card"><div class="card-head"><div><span class="task-tag">DAILY RANDOM MISSION</span><h3 id="mainCategory">Today's mission</h3></div><span class="pill">DAILY</span></div><p class="mission" id="mainTask">Loading mission…</p><p class="hint" id="mainHint">Choose a pace you can safely manage.</p><label class="tick-row"><input type="checkbox" id="mainCheck"><span class="fake-check"></span><span>Mission completed</span></label></section>
+<section class="mission-card"><div class="card-head"><div><span class="task-tag">FIXED DAILY TASK</span><h3>Physical activity</h3></div><span class="pill">DAILY</span></div><p class="mission">Complete 70 push-ups, split into manageable sets.</p><p class="hint">Use good form, rest between sets, and scale down if needed. Stop if you feel pain.</p><label class="tick-row"><input type="checkbox" id="pushCheck"><span class="fake-check"></span><span>Push-ups completed</span></label></section>
+<section class="mission-card food-card"><div class="card-head"><div><span class="task-tag">DAILY FOOD FOCUS</span><h3>Fuel yourself well</h3></div><span class="pill">FOOD</span></div><p class="mission" id="foodTask">Loading food focus…</p><p class="hint">A simple suggestion, not a strict diet. Eat normally and respect your needs.</p><label class="tick-row"><input type="checkbox" id="foodCheck"><span class="fake-check"></span><span>Food focus done</span></label></section>
+<section class="side-card"><div class="card-head"><div><span class="task-tag">SIDE MISSION · ABOUT 2 HOURS</span><h3>Today's harder challenge</h3></div><span class="pill side-pill">EXTRA</span></div><p class="mission" id="sideTask">Loading side mission…</p><p class="hint">This is extra. Do it when your schedule allows; don't sacrifice sleep or essential work.</p><label class="tick-row"><input type="checkbox" id="sideCheck"><span class="fake-check"></span><span>Side mission completed</span></label></section>
+<div class="completion" id="completion" aria-live="polite">Complete the daily mission, activity and food focus to mark today complete. Side mission is a bonus.</div>
+<section class="history"><div class="history-head"><h3>Your 60 days</h3><span class="muted small">Tap a day to review</span></div><div class="days" id="daysGrid"></div><div class="legend"><span><i class="green"></i> Complete</span><span><i class="gold"></i> In progress</span><span><i class="grey"></i> Not started</span></div></section>
+<footer>Your progress is saved in this browser on this device.</footer>
+</main><script src="app.js"></script></body></html>
